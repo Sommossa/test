@@ -1,0 +1,17 @@
+[
+  {
+    "kullanici_adi": "admin",
+    "sifre": "e10adc3949ba59abbe56e057f20f883e",
+    "ad_soyad": "Sistem Yöneticisi"
+  },
+   {
+    "kullanici_adi": "caner",
+    "sifre": "827ccb0eea8a706c4c34a16891f84e7b",
+    "ad_soyad": "Sistem Yöneticisi"
+  },
+  {
+    "kullanici_adi": "masa1",
+    "sifre": "96e0821639f7ee33e21820697a29e6fb",
+    "ad_soyad": "Kayıt Masası 1"
+  }
+]

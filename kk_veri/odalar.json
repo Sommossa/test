@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "ad": "Single (Tek Kişilik)",
+        "kontenjan": 10
+    },
+    {
+        "id": 2,
+        "ad": "Double (Çift Kişilik)",
+        "kontenjan": 5
+    },
+    {
+        "id": 1779650080,
+        "ad": "Triple (3 kişilik)",
+        "kontenjan": 5
+    },
+    {
+        "id": 1779650090,
+        "ad": "Family",
+        "kontenjan": 4
+    },
+    {
+        "id": 1779650099,
+        "ad": "Krallll suit",
+        "kontenjan": 10
+    }
+]

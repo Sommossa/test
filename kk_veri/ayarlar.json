@@ -1,0 +1,256 @@
+{
+    "global_noshow_tarih": "2026-05-25",
+    "global_noshow_saat": "23:15",
+    "noshow": {
+        "KONGRE 1": {
+            "tarih": "2026-06-04",
+            "saat": "23:00"
+        }
+    },
+    "yemek_kontenjan": {
+        "KONGRE 1": {
+            "limit": 50,
+            "tarih": "2026-06-26",
+            "saat": "22:00"
+        }
+    },
+    "kongreler": {
+        "KONGRE 1": {
+            "ad": "KONGRE 1",
+            "otel_adi": "Tita",
+            "yan_oteller": [
+                {
+                    "ad": "la",
+                    "aciklama": ""
+                },
+                {
+                    "ad": "lu",
+                    "aciklama": ""
+                },
+                {
+                    "ad": "hotayi otel",
+                    "aciklama": ""
+                }
+            ],
+            "otel_finans": {
+                "para_birimi": "EUR",
+                "kdv_orani": 18,
+                "odeme_vade_gun": 30,
+                "iptal_politikasi": ""
+            },
+            "kayit_turleri": [
+                {
+                    "ad": "erken",
+                    "otel_adi": "Tita",
+                    "oda_tipi": "Single (Tek Kişilik)",
+                    "erken_fiyat": 750,
+                    "standart_fiyat": 1000,
+                    "gec_fiyat": 1500,
+                    "baslangic": "2026-06-08",
+                    "bitis": "2026-06-13"
+                },
+                {
+                    "ad": "standart",
+                    "otel_adi": "la",
+                    "oda_tipi": "",
+                    "erken_fiyat": 650,
+                    "standart_fiyat": 900,
+                    "gec_fiyat": 1250,
+                    "baslangic": "2026-06-08",
+                    "bitis": "2026-06-13"
+                },
+                {
+                    "ad": "Dış Katılım",
+                    "otel_adi": "Tita",
+                    "oda_tipi": "",
+                    "erken_fiyat": 550,
+                    "standart_fiyat": 700,
+                    "gec_fiyat": 1000,
+                    "baslangic": "2026-06-08",
+                    "bitis": "2026-06-13"
+                },
+                {
+                    "ad": "Hekim (Erken)",
+                    "otel_adi": "la",
+                    "oda_tipi": "",
+                    "erken_fiyat": 450,
+                    "standart_fiyat": 600,
+                    "gec_fiyat": 900,
+                    "baslangic": "2026-06-08",
+                    "bitis": "2026-06-13"
+                },
+                {
+                    "ad": "Hekim (Geç)",
+                    "otel_adi": "Tita",
+                    "oda_tipi": "Single (Tek Kişilik)",
+                    "erken_fiyat": 350,
+                    "standart_fiyat": 500,
+                    "gec_fiyat": 800,
+                    "baslangic": "2026-06-08",
+                    "bitis": "2026-06-13"
+                }
+            ],
+            "oda_tipleri_kontenjan": {
+                "Single (Tek Kişilik)": {
+                    "kisi": 1,
+                    "fiyat": 5,
+                    "kontenjanlar": {
+                        "Tita": 15,
+                        "la": 0,
+                        "lu": 0,
+                        "hotayi otel": 0
+                    }
+                },
+                "Double (Çift Kişilik)": {
+                    "kisi": 1,
+                    "fiyat": 10,
+                    "kontenjanlar": {
+                        "Tita": 10,
+                        "la": 0,
+                        "lu": 0,
+                        "hotayi otel": 0
+                    }
+                },
+                "Triple (3 kişilik)": {
+                    "kisi": 1,
+                    "fiyat": 20,
+                    "kontenjanlar": {
+                        "Tita": 5,
+                        "la": 0,
+                        "lu": 0,
+                        "hotayi otel": 0
+                    }
+                },
+                "Family": {
+                    "kisi": 1,
+                    "fiyat": 30,
+                    "kontenjanlar": {
+                        "Tita": 3,
+                        "la": 0,
+                        "lu": 0,
+                        "hotayi otel": 0
+                    }
+                },
+                "Krallll suit": {
+                    "kisi": 1,
+                    "fiyat": 0,
+                    "kontenjanlar": {
+                        "Tita": 1,
+                        "la": 0,
+                        "lu": 0,
+                        "hotayi otel": 0
+                    }
+                },
+                "Yok": {
+                    "kisi": 1,
+                    "fiyat": 0,
+                    "kontenjanlar": {
+                        "Tita": 0,
+                        "la": 0,
+                        "lu": 0,
+                        "hotayi otel": 0
+                    }
+                }
+            },
+            "transfer_araclar": [
+                {
+                    "id": "tr_1_1780947792",
+                    "arac_turu": "Minibüs",
+                    "kapasite": 14,
+                    "fiyat": 1500,
+                    "para_birimi": "EUR",
+                    "aciklama": "Havalimanı - Otel transferi"
+                },
+                {
+                    "id": "tr_2_1780947792",
+                    "arac_turu": "Otobüs",
+                    "kapasite": 46,
+                    "fiyat": 3500,
+                    "para_birimi": "EUR",
+                    "aciklama": "Toplu transfer için"
+                },
+                {
+                    "id": "tr_3_1780947792",
+                    "arac_turu": "VIP Araç",
+                    "kapasite": 4,
+                    "fiyat": 2000,
+                    "para_birimi": "EUR",
+                    "aciklama": "Özel konuklar için"
+                }
+            ],
+            "otel_kayit_eslesme": {
+                "erken": "la",
+                "standart": "Tita"
+            },
+            "ek_ozellikler": {
+                "welcomepaketi": true,
+                "kongre_cantasi": true,
+                "badge_baski": true,
+                "wifi_destek": true,
+                "engelli_erisim": false,
+                "ozel_diyet_menusu": true,
+                "aciklama": "Kongre için ek hizmetler ve özellikler"
+            }
+        },
+        "KONGRE 2": {
+            "ad": "KONGRE 2",
+            "otel_adi": "Liberti",
+            "yan_oteller": [],
+            "otel_finans": {
+                "para_birimi": "TRY",
+                "kdv_orani": 18,
+                "odeme_vade_gun": 30,
+                "iptal_politikasi": ""
+            },
+            "kayit_turleri": [
+                {
+                    "ad": "hekim",
+                    "otel_adi": "Liberti",
+                    "oda_tipi": "Single (Tek Kişilik)",
+                    "erken_fiyat": 1000,
+                    "standart_fiyat": 2000,
+                    "gec_fiyat": 3000,
+                    "baslangic": "2026-06-08",
+                    "bitis": "2026-06-15"
+                },
+                {
+                    "ad": "FİRMA",
+                    "otel_adi": "Liberti",
+                    "oda_tipi": "DBL",
+                    "erken_fiyat": 1200,
+                    "standart_fiyat": 2200,
+                    "gec_fiyat": 3300,
+                    "baslangic": "2026-06-08",
+                    "bitis": "2026-06-15"
+                }
+            ],
+            "oda_tipleri_kontenjan": {
+                "Single (Tek Kişilik)": {
+                    "kisi": 1,
+                    "fiyat": 0,
+                    "kontenjanlar": {
+                        "Liberti": 1
+                    }
+                },
+                "DBL": {
+                    "kisi": 2,
+                    "fiyat": 0,
+                    "kontenjanlar": {
+                        "Liberti": 2
+                    }
+                }
+            },
+            "transfer_araclar": [],
+            "ek_ozellikler": {
+                "welcomepaketi": false,
+                "kongre_cantasi": false,
+                "badge_baski": false,
+                "wifi_destek": false,
+                "engelli_erisim": false,
+                "ozel_diyet_menusu": false,
+                "aciklama": ""
+            }
+        }
+    },
+    "aktif_kongre_id": "KONGRE 1"
+}
